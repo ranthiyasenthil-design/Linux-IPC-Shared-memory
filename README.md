@@ -133,7 +133,10 @@ int main() {
 
 
 ## OUTPUT
-![image](ex06.png) 
-![image](ex6.1.png)
+```![image](ex06.png)```
+<img width="1635" height="962" alt="image" src="https://github.com/user-attachments/assets/0b9bb1ac-9fc6-439b-a5b4-c2d9eb7a7b2f" />
+<img width="1573" height="1000" alt="image" src="https://github.com/user-attachments/assets/80806923-a543-404b-951f-7a99f207b24b" />
+
+```![image](ex6.1.png)```
 # RESULT:
 The program is executed successfully.
